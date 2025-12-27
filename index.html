@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para Vos ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <button onclick="mostrar('inicio')">Inicio</button>
+        <button onclick="mostrar('historia')">Nuestra historia</button>
+        <button onclick="mostrar('Como sigue la historia')">Nuestro Presente</button>
+        <button onclick="mostrar('propuesta')">La pregunta</button>
+    </nav>
+
+    <!-- SECCIONES -->
+    <section id="inicio" class="seccion activa">
+        <h1>Hola Mi Amor ❤️</h1>
+        <p>Hice esto especialmente para vos.</p>
+        <img src="foto4.jpg" class="foto" alt="Nosotros">
+    </section>
+
+    <section id="historia" class="seccion">
+        <h1>Nuestra historia</h1>
+         <img src="foto1.jpg" class="foto" alt="Nosotros">
+        <p>Quién diría
+que un día cualquiera,
+con el dedo deslizando pantallas sin pensar,
+iba a empezar algo tan grande.
+
+No sabía que responderte esa historia
+era abrir una puerta invisible,
+una de esas que no hacen ruido
+pero cambian el camino entero.
+
+Nunca imaginé
+que una historia de amor
+podía empezar así,
+sin castillos ni promesas,
+solo dos almas cruzándose
+en el momento exacto.
+
+Porque no fue casualidad.
+Fue destino disfrazado de coincidencia.
+Estuvimos ahí, tan cerca durante años,
+caminando las mismas calles del tiempo
+sin mirarnos,
+hasta que el universo dijo: ahora.
+
+Y entonces pasó.
+La luna levantó la mirada
+y encontró por fin su estrella.
+No para brillar más fuerte,
+sino para acompañarse en la noche.
+
+Porque la luna no necesita que la alumbren,
+solo alguien que la entienda.
+Y la estrella no quiere ser la más brillante,
+solo quiere tener a quién guiar.
+
+Nos esperamos sin saberlo,
+y ahora estamos acá,
+demostrando que algunas historias
+no empiezan con un “hola”,
+sino con un destino que se cansa de esperar.</p>
+    </section>
+
+    <section id="Como sigue la historia" class="seccion">
+        <h1>Lo que siento hoy</h1>
+        <img src="foto2.jpg" class="foto" alt="Nosotros">
+        <p>Hoy no quiero cambiar nada
+de lo que me trajo hasta este punto.
+Ni los errores,
+ni los desvíos,
+ni las noches donde parecía
+que todo iba en dirección contraria.
+
+Porque cada paso —incluso el torcido—
+me fue empujando, sin saberlo,
+hasta vos.
+
+No llegué perfecto,
+ni con la vida resuelta,
+pero llegué real.
+Y vos estabas ahí,
+como si el camino entero
+hubiera sido solo una forma lenta
+de encontrarnos.
+
+Todavía tenemos cosas por aprender,
+heridas que entender,
+silencios que escuchar.
+Pero eso también es parte del viaje,
+porque amar no es llegar sabiendo,
+es animarse a crecer juntos.
+
+Antes fuimos estrella y luna
+buscándose en la distancia,
+ahora somos dos cuerpos
+aprendiendo a compartir el mismo cielo.
+
+Y si hoy miro atrás,
+no cambiaría nada.
+Porque todo —absolutamente todo—
+me trajo hasta este presente
+donde te elijo sin duda,
+sin promesas exageradas,
+solo con la certeza
+de que quiero seguir caminando
+a tu lado.</p>
+    </section>
+
+    <section id="propuesta" class="seccion">
+        <h1>No vengo a prometerte mundos perfectos
+ni a jurar cosas que el tiempo no pueda sostener.
+Vengo con lo que soy,
+con mis ganas, mis miedos,
+y este deseo tranquilo de quedarme.
+
+No te hablo de para siempre,
+te hablo de ahora.
+De elegirnos sin presión,
+de caminar juntos sin apurarnos,
+de ver qué pasa cuando dos personas
+deciden intentarlo de verdad.
+
+No quiero ser quien te complete,
+solo quien te acompañe.
+El que esté cuando rías,
+y también cuando el día pese un poco más.
+
+Por eso hoy no te prometo nada imposible,
+solo una pregunta sincera,
+de esas que nacen del pecho:
+
+¿Puedo ser yo el que camine a tu lado?
+¿El que te tome la mano cuando el mundo se mueva?
+¿El que te elija cada día,
+si vos también me elegís a mí?
+
+Porque si la respuesta es sí,
+no necesito más.
+Con eso,
+me alcanza el universo entero. 💫</h1>
+
+<img src="foto3.jpg" class="foto" alt="Nosotros">
+        <p>¿Puedo ser tu novio? 💖</p>
+
+        <form action="https://formspree.io/f/mnjqdozv." method="POST">
+            <input type="hidden" name="respuesta" id="respuesta">
+            <button onclick="setRespuesta('Sí ❤️')">Sí</button>
+            <button onclick="setRespuesta('No 😢')">No</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
