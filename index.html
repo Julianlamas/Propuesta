@@ -6,20 +6,30 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    
+
 
     <!-- NAVBAR -->
     <nav class="navbar">
         <button onclick="mostrar('inicio')">Inicio</button>
         <button onclick="mostrar('historia')">Nuestra historia</button>
-        <button onclick="mostrar('Como sigue la historia')">Nuestro Presente</button>
+        <button onclick="mostrar('presente')">Nuestro Presente</button>
+         <button onclick="mostrar('emociones')">Cómo te sentís</button>
         <button onclick="mostrar('propuesta')">La pregunta</button>
     </nav>
 
     <!-- SECCIONES -->
     <section id="inicio" class="seccion activa">
         <h1>Hola Mi Amor ❤️</h1>
+        <p id="saludo" class="saludo"></p>
+         <img src="gif2.gif" class="gif-principal" alt="vos y yo">
         <p>Hice esto especialmente para vos.</p>
-        <img src="foto4.jpg" class="foto" alt="Nosotros">
+     <button id="botonInicio" class="btn-inicio">
+    🌙 Entrar
+</button>
+
+
+        
     </section>
 
     <section id="historia" class="seccion">
@@ -66,8 +76,10 @@ demostrando que algunas historias
 no empiezan con un “hola”,
 sino con un destino que se cansa de esperar.</p>
     </section>
+<div class="contador">
+    
 
-    <section id="Como sigue la historia" class="seccion">
+    <section id="presente" class="seccion">
         <h1>Lo que siento hoy</h1>
         <img src="foto2.jpg" class="foto" alt="Nosotros">
         <p>Hoy no quiero cambiar nada
@@ -145,6 +157,7 @@ no necesito más.
 Con eso,
 me alcanza el universo entero. 💫</h1>
 
+
 <img src="foto3.jpg" class="foto" alt="Nosotros">
         <p>¿Puedo ser tu novio? 💖</p>
 
@@ -155,6 +168,30 @@ me alcanza el universo entero. 💫</h1>
         </form>
     </section>
 
-    <script src="script.js"></script>
+   
+
+<section id="emociones" class="seccion">
+        
+<h1>¿Cómo te sentís hoy?</h1>
+
+<div class="emociones">
+    <button onclick="mostrarMensaje('feliz')">😊 Me siento bien</button>
+    <button onclick="mostrarMensaje('triste')">😔 Me siento triste</button>
+    <button onclick="mostrarMensaje('enojada')">😡 Estoy enojada</button>
+</div>
+
+<p id="mensaje" class="mensaje"></p>
+
+  </section>
+
+<audio id="musica" loop>
+    <source src="Sanctuary.mp3.mp3" type="audio/mpeg">
+</audio>
+<div id="contador-tiempo">
+    💞 Llevamos juntos: <span id="tiempo-juntos"></span>
+</div>
+
+ <script src="script.js"></script>
+
 </body>
 </html>
